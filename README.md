@@ -1,4 +1,4 @@
-# Your-OWN-AI (Java Edition) — A Vector Database from Scratch + Local RAG
+# RAGForce — A Vector Database from Scratch + Local RAG
 
 A fully working **vector database** built from scratch in **pure Java** (zero third-party libraries) with a web UI.
 It implements **HNSW**, **KD-Tree** and **Brute Force** nearest-neighbour search side by side, plus a
